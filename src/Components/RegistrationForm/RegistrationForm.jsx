@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import ScrollReveal from 'scrollreveal';
 import './RegistrationForm.css'
+import { useNavigate } from 'react-router';
 
 const RegistrationForm = () => {
 
@@ -10,7 +11,7 @@ const RegistrationForm = () => {
     time: '',
     players: '',
     hours: '',
-    paddle: ''
+    paddle: false
   })
 
   const handleChange = (e) => {
@@ -22,6 +23,7 @@ const RegistrationForm = () => {
     })
   }
 
+  const navigate = useNavigate();
   const handleSumbit = (e) => {
     e.preventDefault()
 
@@ -29,7 +31,8 @@ const RegistrationForm = () => {
       "bookData",
       JSON.stringify(formData)
     )
-    alert("You have successfully booked your game!")
+
+    navigate("/congratulation");
   }
 
   // Design animation 

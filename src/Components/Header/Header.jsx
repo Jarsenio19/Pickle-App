@@ -27,6 +27,20 @@ const Header = () => {
   }, [])
 
 
+  // Scroll to Registration Form
+  const scrollToRegistration = () => {
+    const section = document.getElementById('registration')
+
+    if (section) {
+      section.scrollIntoView({
+        behavior: 'smooth',
+      })
+    }
+
+    setIsOpen(false)
+  }
+
+
   return (
     <>
       <div className='primary-header'>
@@ -47,7 +61,7 @@ const Header = () => {
 
             <nav className={`primary-navigation ${isOpen ? 'active' : ''}`}>
               <ul role='' id='primary-navigation'>
-                <li>HOME</li>
+                <li><button onClick={scrollToRegistration}>BOOK NOW</button></li>
                 <li>SERVICE</li>
                 <li>PORTFOLIO</li>
                 <li>CONTACT US</li>
