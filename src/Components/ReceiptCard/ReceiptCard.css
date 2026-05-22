@@ -1,0 +1,64 @@
+/* Receipt.css */
+
+.receipt-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.receipt-card {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.receipt-card h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.receipt-details,
+.receipt-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.total {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--clr-primary-400);
+}
+
+hr {
+  margin: 20px 0;
+}
+
+.back-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  border: none;
+  background: var(--clr-primary-400);
+  color: var(--clr-neutral-150);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.back-btn:hover {
+  background: var(--clr-primary-400);
+}

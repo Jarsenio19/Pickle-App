@@ -1,10 +1,9 @@
-import React from 'react'
-import Header from '../Components/Header/Header'
+import Hero from '../components/Hero/Hero'
 
 const Landing = () => {
   return (
     <>
-      <Header />
+      <Hero />
     </>
   )
 }
