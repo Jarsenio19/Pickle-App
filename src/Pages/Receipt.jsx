@@ -1,10 +1,8 @@
-import Header from '../Components/Header/Header'
-import ReceiptCard from '../Components/ReceiptCard/ReceiptCard'
+import ReceiptCard from '../components/ReceiptCard/ReceiptCard'
 
 const Receipt = () => {
   return (
     <>
-      <Header />
       <ReceiptCard />
     </>
   )

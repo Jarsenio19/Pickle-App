@@ -1,10 +1,8 @@
-import Header from '../Components/Header/Header'
-import RegistrationForm from '../Components/RegistrationForm/RegistrationForm'
+import RegistrationForm from '../components/RegistrationForm/RegistrationForm'
 
 const Registration = () => {
   return (
     <>
-      <Header />
       <RegistrationForm />
     </>
   )

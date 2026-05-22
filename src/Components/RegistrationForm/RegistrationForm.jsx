@@ -25,6 +25,7 @@ const RegistrationForm = () => {
 
   const navigate = useNavigate();
   const handleSumbit = (e) => {
+    console.log('formData', formData)
     e.preventDefault()
 
     localStorage.setItem(
@@ -57,6 +58,10 @@ const RegistrationForm = () => {
       });
     });
   }, []);
+
+  const handleRadio = () => {
+    setFormData((prev) => ({ ...prev, paddle: !prev.paddle }))
+  }
   // -----------------------------
 
   return (
@@ -69,38 +74,40 @@ const RegistrationForm = () => {
             <div className='form-first'>
               <span className='title'>Personal Details</span>
               <div className='details-person'>
-
                 {/* RIGHT */}
                 <div className='fields'>
                   <div className='input-fields'>
                     <label>Full Name</label>
                     <input
-                      type="text"
+                      type='text'
                       name='fullName'
                       placeholder='Enter your name'
                       value={formData.fullName}
                       onChange={handleChange}
-                      required />
+                      required
+                    />
                   </div>
 
                   <div className='input-fields'>
                     <label>Date</label>
                     <input
-                      type="date"
+                      type='date'
                       name='date'
                       onChange={handleChange}
                       value={formData.date}
-                      required />
+                      required
+                    />
                   </div>
 
                   <div className='input-fields'>
                     <label>Time</label>
                     <input
-                      type="time"
+                      type='time'
                       name='time'
                       onChange={handleChange}
                       value={formData.time}
-                      required />
+                      required
+                    />
                   </div>
                 </div>
 
@@ -109,48 +116,54 @@ const RegistrationForm = () => {
                   <div className='input-fields'>
                     <label>Number of Players</label>
                     <input
-                      type="number"
+                      type='number'
                       name='players'
                       placeholder='Enter here...'
                       onChange={handleChange}
                       value={formData.players}
-                      required />
+                      required
+                    />
                   </div>
 
                   <div className='input-fields'>
                     <label>Hours</label>
                     <input
-                      type="number"
+                      type='number'
                       name='hours'
                       placeholder='Enter here...'
                       onChange={handleChange}
                       value={formData.hours}
-                      required />
+                      required
+                    />
                   </div>
 
-                  <div className="input-field">
+                  {/* CHECKBOX VS RADIOBUTTON */}
+                  <div className='input-field'>
                     <label>Rent a Paddle?</label>
-
-
-                    <div className="options">
+                    <div className='options'>
                       <span>Yes</span>
-                      <input type="checkbox" required />
-
+                      <input
+                        onChange={handleRadio}
+                        type='radio'
+                        checked={formData.paddle}
+                      />
                       <span>No</span>
-                      <input type="checkbox" required />
+                      <input
+                        onChange={handleRadio}
+                        type='radio'
+                        checked={!formData.paddle}
+                      />
                     </div>
                   </div>
-                </div>
 
+                  
+                </div>
               </div>
-              <button
-                type='submit'
-                className='submit-btn'>
+              <button type='submit' className='submit-btn'>
                 Submit
               </button>
             </div>
           </form>
-
         </div>
       </div>
     </div>

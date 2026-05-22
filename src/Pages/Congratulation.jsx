@@ -1,5 +1,4 @@
-import React from 'react'
-import CongratulationCard from '../Components/CongratulationCard/CongratulationCard'
+import CongratulationCard from '../components/CongratulationCard/CongratulationCard'
 
 const Congratulation = () => {
   return (

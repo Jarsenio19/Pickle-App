@@ -1,8 +1,7 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import Pickle from '../../assets/Pickle.png'
 import './Header.css'
 import { GiHamburgerMenu } from "react-icons/gi";
-import { MdClose } from "react-icons/md";
 import { Link } from 'react-router';
 
 
@@ -19,7 +18,6 @@ const Header = () => {
   useEffect(() => {
     const handleClickOutside = () => {
       setIsOpen(false)
-      setIsGenresOpen(false)
     }
 
     document.addEventListener('click', handleClickOutside)
@@ -67,7 +65,6 @@ const Header = () => {
                 <li>CONTACT US</li>
               </ul>
             </nav>
-
           </div>
         </div>
       </div>
